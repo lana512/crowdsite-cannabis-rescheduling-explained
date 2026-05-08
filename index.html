@@ -1,0 +1,1202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cannabis Rescheduling Explained</title>
+  <meta name="description" content="Cannabis Rescheduling Explained" />
+  <style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html, body {
+  width: 100vw;
+  min-height: 100vh;
+  font-family: Georgia, 'Times New Roman', serif;
+  background: #faf7f2;
+  color: #1f2937;
+  scroll-behavior: smooth;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  overflow-y: auto;
+  overflow-x: hidden;
+  font-family: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;
+}
+
+/* ── HEADER ── */
+.site-header {
+  background: #0f5132;
+  padding: 3.5rem 1.5rem 3rem;
+}
+
+.header-inner {
+  max-width: 860px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.header-badge {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.12);
+  color: #e5e7eb;
+  font-family: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.site-title {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(2rem, 5vw, 3.25rem);
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+}
+
+.site-subtitle {
+  font-family: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;
+  font-size: clamp(1rem, 2.2vw, 1.2rem);
+  color: #d1fae5;
+  line-height: 1.5;
+  max-width: 640px;
+}
+
+.header-btn {
+  display: inline-block;
+  margin-top: 0.5rem;
+  background: #d4a017;
+  color: #1f2937;
+  font-family: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;
+  font-size: 0.92rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  padding: 0.65rem 1.4rem;
+  border-radius: 999px;
+  transition: background 0.18s ease, transform 0.12s ease;
+}
+
+.header-btn:hover {
+  background: #b8880f;
+  transform: translateY(-1px);
+}
+
+.header-btn:active {
+  transform: translateY(0);
+}
+
+/* ── MAIN ── */
+main {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem 4rem;
+}
+
+/* ── TL;DR SECTION ── */
+.tldr-section {
+  margin-bottom: 3.5rem;
+}
+
+.section-label {
+  font-family: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #0f5132;
+  margin-bottom: 1.25rem;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.25rem;
+}
+
+@media (max-width: 600px) {
+  .card-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #e5e0d8;
+  border-top: 3px solid #0f5132;
+  border-radius: 6px;
+  padding: 1.4rem 1.5rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.card-tag {
+  font-family: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #d4a017;
+}
+
+.card p {
+  font-family: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;
+  font-size: 0.97rem;
+  line-height: 1.65;
+  color: #1f2937;
+}
+
+/* ── Q&A SECTION ── */
+.qa-section {
+  margin-top: 0;
+}
+
+/* Search */
+.qa-search-wrap {
+  margin-bottom: 1.25rem;
+}
+
+.qa-search-row {
+  display: flex;
+  gap: 0.6rem;
+  align-items: stretch;
+}
+
+.qa-search {
+  flex: 1;
+  padding: 0.75rem 1.1rem;
+  font-family: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;
+  font-size: 0.97rem;
+  color: #1f2937;
+  background: #ffffff;
+  border: 1.5px solid #c9c4bc;
+  border-radius: 6px;
+  outline: none;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.qa-search:focus {
+  border-color: #0f5132;
+  box-shadow: 0 0 0 3px rgba(15, 81, 50, 0.12);
+}
+
+.qa-search::placeholder {
+  color: #9ca3af;
+}
+
+.qa-ask-btn {
+  padding: 0.75rem 1.4rem;
+  font-family: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;
+  font-size: 0.97rem;
+  font-weight: 700;
+  color: #ffffff;
+  background: #0f5132;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.1s ease;
+  white-space: nowrap;
+}
+
+.qa-ask-btn:hover {
+  background: #0a3d25;
+  transform: translateY(-1px);
+}
+
+.qa-ask-btn:active {
+  transform: translateY(0);
+}
+
+/* Best Answer Card */
+.best-answer-card {
+  display: none;
+  background: #fdf8ec;
+  border: 1px solid #e5e0d8;
+  border-left: 4px solid #d4a017;
+  border-radius: 6px;
+  padding: 1.4rem 1.5rem 1.5rem;
+  margin-bottom: 1.75rem;
+}
+
+.best-answer-card.is-visible {
+  display: block;
+}
+
+.best-answer-label {
+  font-family: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #d4a017;
+  margin-bottom: 0.5rem;
+}
+
+.best-answer-question {
+  font-family: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #0f5132;
+  margin-bottom: 0.75rem;
+  line-height: 1.4;
+}
+
+.best-answer-body {
+  font-family: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;
+  font-size: 0.97rem;
+  line-height: 1.7;
+  color: #374151;
+}
+
+.best-answer-no-match {
+  font-family: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;
+  font-size: 0.97rem;
+  line-height: 1.7;
+  color: #374151;
+  font-style: italic;
+  margin-bottom: 1rem;
+}
+
+.best-answer-fallback-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.25rem;
+}
+
+/* Chips */
+.chip-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-bottom: 2rem;
+}
+
+.chip {
+  display: inline-block;
+  padding: 0.45rem 1rem;
+  font-family: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: #0f5132;
+  background: transparent;
+  border: 1.75px solid #0f5132;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease, transform 0.1s ease;
+  line-height: 1.4;
+}
+
+.chip:hover {
+  background: #0f5132;
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+.chip:active {
+  transform: translateY(0);
+}
+
+.chip--fallback {
+  font-size: 0.82rem;
+  padding: 0.38rem 0.9rem;
+  color: #92400e;
+  border-color: #d4a017;
+  background: transparent;
+}
+
+.chip--fallback:hover {
+  background: #d4a017;
+  color: #1f2937;
+  transform: translateY(-1px);
+}
+
+/* Accordion */
+.accordion {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  border: 1px solid #e5e0d8;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.accordion-item {
+  border-bottom: 1px solid #e5e0d8;
+  transition: opacity 0.18s ease;
+}
+
+.accordion-item:last-child {
+  border-bottom: none;
+}
+
+.accordion-item.is-dimmed {
+  opacity: 0.25;
+  pointer-events: none;
+}
+
+.accordion-trigger {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.1rem 1.4rem;
+  background: #ffffff;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  font-family: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1f2937;
+  transition: background 0.15s ease;
+}
+
+.accordion-trigger:hover {
+  background: #f5f2ed;
+}
+
+.accordion-trigger[aria-expanded="true"] {
+  background: #f0faf4;
+  color: #0f5132;
+}
+
+.accordion-icon {
+  flex-shrink: 0;
+  width: 1.1rem;
+  height: 1.1rem;
+  position: relative;
+  display: inline-block;
+}
+
+.accordion-icon::before,
+.accordion-icon::after {
+  content: '';
+  position: absolute;
+  background: currentColor;
+  border-radius: 2px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  transition: transform 0.22s ease, opacity 0.22s ease;
+}
+
+.accordion-icon::before {
+  width: 100%;
+  height: 2px;
+}
+
+.accordion-icon::after {
+  width: 2px;
+  height: 100%;
+}
+
+.accordion-trigger[aria-expanded="true"] .accordion-icon::after {
+  transform: translate(-50%, -50%) rotate(90deg);
+  opacity: 0;
+}
+
+.accordion-body {
+  display: none;
+  padding: 0 1.4rem 1.25rem;
+  background: #f0faf4;
+}
+
+.accordion-body.is-open {
+  display: block;
+}
+
+.accordion-body p {
+  font-family: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;
+  font-size: 0.97rem;
+  line-height: 1.7;
+  color: #374151;
+}
+
+/* Search highlight */
+mark.search-highlight {
+  background: #fef08a;
+  color: #1f2937;
+  font-weight: 700;
+  border-radius: 2px;
+  padding: 0 1px;
+}
+
+/* ── FOOTER ── */
+.site-footer {
+  background: #1a1a1a;
+  color: #d1d5db;
+  padding: 3rem 1.5rem;
+  margin-top: 0;
+}
+
+.footer-inner {
+  max-width: 860px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.5rem;
+}
+
+@media (max-width: 600px) {
+  .footer-inner {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
+
+.footer-heading {
+  font-family: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #9ca3af;
+  margin-bottom: 1rem;
+}
+
+.footer-link-tip {
+  font-family: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;
+  font-size: 0.82rem;
+  line-height: 1.55;
+  color: #d4a017;
+  margin-bottom: 0.9rem;
+}
+
+.footer-links {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.footer-links a {
+  font-family: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;
+  font-size: 0.95rem;
+  color: #6ee7b7;
+  font-weight: 600;
+  text-decoration: underline;
+  transition: color 0.15s ease;
+}
+
+.footer-links a::after {
+  content: ' \2197';
+  font-size: 0.85em;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.footer-links a:hover {
+  color: #a7f3d0;
+}
+
+.footer-disclaimer {
+  font-family: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;
+  font-size: 0.92rem;
+  line-height: 1.7;
+  color: #9ca3af;
+}
+
+/* ── PRINT ── */
+@media print {
+  html, body {
+    background: #ffffff;
+    color: #000000;
+  }
+
+  .qa-search-wrap {
+    display: none;
+  }
+
+  .best-answer-card {
+    display: none !important;
+  }
+
+  .chip-list {
+    display: none;
+  }
+
+  .header-btn {
+    display: none;
+  }
+
+  .site-header {
+    background: #ffffff;
+    padding: 1.5rem 0;
+    border-bottom: 2px solid #000000;
+  }
+
+  .site-title {
+    color: #000000;
+    font-size: 1.8rem;
+  }
+
+  .site-subtitle {
+    color: #333333;
+  }
+
+  .header-badge {
+    background: transparent;
+    border-color: #333333;
+    color: #333333;
+  }
+
+  .accordion {
+    border: none;
+  }
+
+  .accordion-item {
+    border-bottom: 1px solid #cccccc;
+    opacity: 1 !important;
+    pointer-events: auto !important;
+  }
+
+  .accordion-item.is-dimmed {
+    opacity: 1 !important;
+    pointer-events: auto !important;
+  }
+
+  .accordion-trigger {
+    background: transparent !important;
+    color: #000000 !important;
+    font-size: 1rem;
+    padding: 0.75rem 0;
+  }
+
+  .accordion-icon {
+    display: none;
+  }
+
+  .accordion-body {
+    display: block !important;
+    background: transparent;
+    padding: 0 0 0.75rem 0;
+  }
+
+  .accordion-body p {
+    color: #000000;
+  }
+
+  .card {
+    border: 1px solid #cccccc;
+    border-top: 3px solid #000000;
+    break-inside: avoid;
+  }
+
+  .site-footer {
+    background: transparent;
+    color: #000000;
+    border-top: 1px solid #cccccc;
+    padding: 1.5rem 0;
+  }
+
+  .footer-heading {
+    color: #333333;
+  }
+
+  .footer-links a {
+    color: #000000;
+  }
+
+  .footer-disclaimer {
+    color: #333333;
+  }
+
+  mark.search-highlight {
+    background: transparent;
+    font-weight: 700;
+  }
+}
+
+  </style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <div class="header-badge">Last reviewed: May 7, 2026</div>
+    <h1 class="site-title">Cannabis Rescheduling Explained</h1>
+    <p class="site-subtitle">DEA Final Rule effective April 28, 2026 &mdash; what it actually changes</p>
+    <a
+      class="header-btn"
+      href="https://www.federalregister.gov/documents/2026/04/28/2026-08176/schedules-of-controlled-substances-rescheduling-of-food-and-drug-administration-approved-products"
+      target="_blank"
+      rel="noopener noreferrer"
+    >View Federal Register Document</a>
+  </div>
+</header>
+
+<main>
+  <section class="tldr-section">
+    <h2 class="section-label">TL;DR</h2>
+    <div class="card-grid">
+      <div class="card">
+        <div class="card-tag">What Changed</div>
+        <p>FDA-approved marijuana drugs and state-medical-licensed products moved from Schedule I to Schedule III of the Controlled Substances Act.</p>
+      </div>
+      <div class="card">
+        <div class="card-tag">What Didn't</div>
+        <p>Recreational marijuana is still federally illegal. Hemp under 0.3% THC is unchanged.</p>
+      </div>
+      <div class="card">
+        <div class="card-tag">Effective</div>
+        <p>April 28, 2026.</p>
+      </div>
+      <div class="card">
+        <div class="card-tag">Why</div>
+        <p>Required by U.S. obligations under the 1961 Single Convention on Narcotic Drugs after HHS recommended Schedule III based on accepted medical use.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="qa-section">
+    <h2 class="section-label">Q&amp;A</h2>
+
+    <div class="qa-search-wrap">
+      <div class="qa-search-row">
+        <input
+          class="qa-search"
+          type="text"
+          placeholder="Ask a question about the rescheduling..."
+          id="qaSearch"
+          autocomplete="off"
+        />
+        <button class="qa-ask-btn" id="qaAskBtn">Ask</button>
+      </div>
+    </div>
+
+    <div class="best-answer-card" id="bestAnswerCard" aria-live="polite"></div>
+
+    <div class="chip-list" role="list">
+      <button class="chip" data-target="qa-1" role="listitem">Is recreational marijuana now legal?</button>
+      <button class="chip" data-target="qa-2" role="listitem">What is Schedule III vs Schedule I?</button>
+      <button class="chip" data-target="qa-3" role="listitem">I own a state-licensed dispensary — what changes?</button>
+      <button class="chip" data-target="qa-4" role="listitem">Does this fix the 280E tax problem?</button>
+      <button class="chip" data-target="qa-5" role="listitem">What about hemp and CBD?</button>
+      <button class="chip" data-target="qa-6" role="listitem">Will banks now serve cannabis businesses?</button>
+      <button class="chip" data-target="qa-7" role="listitem">Can doctors now prescribe marijuana?</button>
+      <button class="chip" data-target="qa-8" role="listitem">Could this rule be reversed?</button>
+      <button class="chip" data-target="qa-9" role="listitem">Can I legally grow marijuana at home?</button>
+      <button class="chip" data-target="qa-10" role="listitem">What about psilocybin or other psychedelics?</button>
+      <button class="chip" data-target="qa-11" role="listitem">Can I get a federal license to grow or sell?</button>
+      <button class="chip" data-target="qa-12" role="listitem">Will employer drug testing change?</button>
+    </div>
+
+    <div class="accordion" id="qaAccordion">
+
+      <div class="accordion-item" id="qa-1">
+        <button class="accordion-trigger" aria-expanded="false">
+          <span>Is recreational marijuana now legal under federal law?</span>
+          <span class="accordion-icon" aria-hidden="true"></span>
+        </button>
+        <div class="accordion-body">
+          <p>No. The rule only applies to FDA-approved drug products containing marijuana, and to marijuana covered by state-issued medical licenses. Adult-use recreational marijuana is still federally illegal. State recreational markets remain in the same gray zone they were before.</p>
+        </div>
+      </div>
+
+      <div class="accordion-item" id="qa-2">
+        <button class="accordion-trigger" aria-expanded="false">
+          <span>What is Schedule III vs Schedule I?</span>
+          <span class="accordion-icon" aria-hidden="true"></span>
+        </button>
+        <div class="accordion-body">
+          <p>Schedule I means no accepted medical use — heroin, LSD. Schedule III means moderate-to-low abuse potential and accepted medical use — like Tylenol with codeine, ketamine, or anabolic steroids. Moving marijuana from I to III is a major legal recognition that it has medical value.</p>
+        </div>
+      </div>
+
+      <div class="accordion-item" id="qa-3">
+        <button class="accordion-trigger" aria-expanded="false">
+          <span>I own a state-licensed dispensary — what changes?</span>
+          <span class="accordion-icon" aria-hidden="true"></span>
+        </button>
+        <div class="accordion-body">
+          <p>If you hold a state-issued license to manufacture, distribute, or dispense marijuana for medical purposes, the rule covers you. You will need a DEA registration through a new expedited fast-track process under 21 CFR Part 1301. Major upside: likely exit from Section 280E tax restrictions.</p>
+        </div>
+      </div>
+
+      <div class="accordion-item" id="qa-4">
+        <button class="accordion-trigger" aria-expanded="false">
+          <span>Does this fix the 280E tax problem?</span>
+          <span class="accordion-icon" aria-hidden="true"></span>
+        </button>
+        <div class="accordion-body">
+          <p>Likely yes for state-licensed medical operators covered by the rule. Section 280E denies business deductions for trafficking in Schedule I or II substances. Schedule III is not in 280E, so covered businesses should regain normal deductions. Talk to a CPA — IRS guidance is still developing.</p>
+        </div>
+      </div>
+
+      <div class="accordion-item" id="qa-5">
+        <button class="accordion-trigger" aria-expanded="false">
+          <span>What about hemp and CBD?</span>
+          <span class="accordion-icon" aria-hidden="true"></span>
+        </button>
+        <div class="accordion-body">
+          <p>No change from this rule. FDA-approved CBD drugs were moved to Schedule V in 2018. Hemp under 0.3 percent delta-9 THC remains federally legal under the 2018 Farm Bill. Note: starting November 12, 2026, the hemp definition shifts to total THC under 0.3 percent (Public Law 119-37) — a separate change.</p>
+        </div>
+      </div>
+
+      <div class="accordion-item" id="qa-6">
+        <button class="accordion-trigger" aria-expanded="false">
+          <span>Will banks now serve state-licensed cannabis businesses?</span>
+          <span class="accordion-icon" aria-hidden="true"></span>
+        </button>
+        <div class="accordion-body">
+          <p>This is the open question. Federal banking law treats Schedule III differently than Schedule I, and many bank policies were tied specifically to Schedule I status. Most banking lawyers expect new policy guidance from FinCEN and bank regulators in coming months.</p>
+        </div>
+      </div>
+
+      <div class="accordion-item" id="qa-7">
+        <button class="accordion-trigger" aria-expanded="false">
+          <span>Can doctors now prescribe marijuana?</span>
+          <span class="accordion-icon" aria-hidden="true"></span>
+        </button>
+        <div class="accordion-body">
+          <p>Only for FDA-approved marijuana drug products. Plain marijuana flower from a dispensary is not an FDA-approved drug — it is covered separately under the state medical marijuana licensing piece of the rule.</p>
+        </div>
+      </div>
+
+      <div class="accordion-item" id="qa-8">
+        <button class="accordion-trigger" aria-expanded="false">
+          <span>Could this rule be reversed?</span>
+          <span class="accordion-icon" aria-hidden="true"></span>
+        </button>
+        <div class="accordion-body">
+          <p>A future DEA could try to reschedule again, but it would face the same Single Convention treaty obligation that drove this rule. Moving marijuana back to Schedule I would likely require congressional action or treaty changes.</p>
+        </div>
+      </div>
+
+      <div class="accordion-item" id="qa-9">
+        <button class="accordion-trigger" aria-expanded="false">
+          <span>Can I now legally grow marijuana at home?</span>
+          <span class="accordion-icon" aria-hidden="true"></span>
+        </button>
+        <div class="accordion-body">
+          <p>No. The rule does not legalize personal cultivation. Federal law still prohibits home cultivation outside of state-licensed medical programs that explicitly authorize patient cultivation. Check your state's specific medical-marijuana rules.</p>
+        </div>
+      </div>
+
+      <div class="accordion-item" id="qa-10">
+        <button class="accordion-trigger" aria-expanded="false">
+          <span>What about psilocybin or other psychedelics?</span>
+          <span class="accordion-icon" aria-hidden="true"></span>
+        </button>
+        <div class="accordion-body">
+          <p>This rule covers marijuana only. Psilocybin remains in Schedule I under federal law. State-level psilocybin programs (Oregon, Colorado) remain in the same federal gray zone.</p>
+        </div>
+      </div>
+
+      <div class="accordion-item" id="qa-11">
+        <button class="accordion-trigger" aria-expanded="false">
+          <span>Can I get a federal license to grow or sell marijuana?</span>
+          <span class="accordion-icon" aria-hidden="true"></span>
+        </button>
+        <div class="accordion-body">
+          <p>Federal manufacturing and distribution licenses are available only through DEA registration tied to state medical marijuana licenses (using the new expedited 21 CFR Part 1301 process). There is still no federal license for adult-use or unrestricted cultivation — it must be through a state medical program.</p>
+        </div>
+      </div>
+
+      <div class="accordion-item" id="qa-12">
+        <button class="accordion-trigger" aria-expanded="false">
+          <span>Will my employer's drug testing change?</span>
+          <span class="accordion-icon" aria-hidden="true"></span>
+        </button>
+        <div class="accordion-body">
+          <p>Probably not immediately. Most workplace drug testing policies are governed by employer choice or specific federal agency rules (like DOT). Schedule III status alone does not change those policies. Watch for new federal guidance on safety-sensitive jobs.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-col">
+      <h2 class="footer-heading">Sources &amp; Citations</h2>
+      <p class="footer-link-tip"><em>Tip: To open a source in a new tab, right-click the link and choose Open in New Tab. (Direct clicks may be blocked by the embedded view.)</em></p>
+      <ul class="footer-links">
+        <li>
+          <a
+            href="https://www.federalregister.gov/documents/2026/04/28/2026-08176/schedules-of-controlled-substances-rescheduling-of-food-and-drug-administration-approved-products"
+            target="_blank"
+            rel="noopener noreferrer"
+          >DEA Final Rule (Federal Register)</a>
+        </li>
+        <li>
+          <a
+            href="https://www.ecfr.gov/current/title-21/part-1301"
+            target="_blank"
+            rel="noopener noreferrer"
+          >21 CFR Part 1301</a>
+        </li>
+        <li>
+          <a
+            href="https://www.govinfo.gov/link/uscode/21/811"
+            target="_blank"
+            rel="noopener noreferrer"
+          >21 USC 811</a>
+        </li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h2 class="footer-heading">Disclaimer</h2>
+      <p class="footer-disclaimer">This page is informational only and is not legal advice. Cannabis law is complex and evolving &mdash; consult a licensed attorney before making business or personal decisions. Information current as of May 7, 2026.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+// ── STOP WORDS ──
+var STOP_WORDS = new Set([
+  'a','an','the','is','are','was','were','do','does','did','can','could',
+  'would','will','may','might','should','i','you','we','they','my','your',
+  'our','their','what','when','where','why','how','this','that','to','of',
+  'in','on','for','with','about','from','by','as','at','it','its','has',
+  'have','had','get','got','now','then','but','or','and','so','if','not',
+  'no','yes','just','like','please','thanks'
+]);
+
+// ── Q&A DATA ──
+var qaData = [
+  {
+    id: 'qa-1',
+    question: 'Is recreational marijuana now legal under federal law?',
+    answer: 'No. The rule only applies to FDA-approved drug products containing marijuana, and to marijuana covered by state-issued medical licenses. Adult-use recreational marijuana is still federally illegal. State recreational markets remain in the same gray zone they were before.'
+  },
+  {
+    id: 'qa-2',
+    question: 'What is Schedule III vs Schedule I?',
+    answer: 'Schedule I means no accepted medical use — heroin, LSD. Schedule III means moderate-to-low abuse potential and accepted medical use — like Tylenol with codeine, ketamine, or anabolic steroids. Moving marijuana from I to III is a major legal recognition that it has medical value.'
+  },
+  {
+    id: 'qa-3',
+    question: 'I own a state-licensed dispensary — what changes?',
+    answer: 'If you hold a state-issued license to manufacture, distribute, or dispense marijuana for medical purposes, the rule covers you. You will need a DEA registration through a new expedited fast-track process under 21 CFR Part 1301. Major upside: likely exit from Section 280E tax restrictions.'
+  },
+  {
+    id: 'qa-4',
+    question: 'Does this fix the 280E tax problem?',
+    answer: 'Likely yes for state-licensed medical operators covered by the rule. Section 280E denies business deductions for trafficking in Schedule I or II substances. Schedule III is not in 280E, so covered businesses should regain normal deductions. Talk to a CPA — IRS guidance is still developing.'
+  },
+  {
+    id: 'qa-5',
+    question: 'What about hemp and CBD?',
+    answer: 'No change from this rule. FDA-approved CBD drugs were moved to Schedule V in 2018. Hemp under 0.3 percent delta-9 THC remains federally legal under the 2018 Farm Bill. Note: starting November 12, 2026, the hemp definition shifts to total THC under 0.3 percent (Public Law 119-37) — a separate change.'
+  },
+  {
+    id: 'qa-6',
+    question: 'Will banks now serve state-licensed cannabis businesses?',
+    answer: 'This is the open question. Federal banking law treats Schedule III differently than Schedule I, and many bank policies were tied specifically to Schedule I status. Most banking lawyers expect new policy guidance from FinCEN and bank regulators in coming months.'
+  },
+  {
+    id: 'qa-7',
+    question: 'Can doctors now prescribe marijuana?',
+    answer: 'Only for FDA-approved marijuana drug products. Plain marijuana flower from a dispensary is not an FDA-approved drug — it is covered separately under the state medical marijuana licensing piece of the rule.'
+  },
+  {
+    id: 'qa-8',
+    question: 'Could this rule be reversed?',
+    answer: 'A future DEA could try to reschedule again, but it would face the same Single Convention treaty obligation that drove this rule. Moving marijuana back to Schedule I would likely require congressional action or treaty changes.'
+  },
+  {
+    id: 'qa-9',
+    question: 'Can I now legally grow marijuana at home?',
+    answer: 'No. The rule does not legalize personal cultivation. Federal law still prohibits home cultivation outside of state-licensed medical programs that explicitly authorize patient cultivation. Check your state\'s specific medical-marijuana rules.'
+  },
+  {
+    id: 'qa-10',
+    question: 'What about psilocybin or other psychedelics?',
+    answer: 'This rule covers marijuana only. Psilocybin remains in Schedule I under federal law. State-level psilocybin programs (Oregon, Colorado) remain in the same federal gray zone.'
+  },
+  {
+    id: 'qa-11',
+    question: 'Can I get a federal license to grow or sell marijuana?',
+    answer: 'Federal manufacturing and distribution licenses are available only through DEA registration tied to state medical marijuana licenses (using the new expedited 21 CFR Part 1301 process). There is still no federal license for adult-use or unrestricted cultivation — it must be through a state medical program.'
+  },
+  {
+    id: 'qa-12',
+    question: 'Will my employer\'s drug testing change?',
+    answer: 'Probably not immediately. Most workplace drug testing policies are governed by employer choice or specific federal agency rules (like DOT). Schedule III status alone does not change those policies. Watch for new federal guidance on safety-sensitive jobs.'
+  }
+];
+
+// ── TOKENIZER (with stop word removal) ──
+function tokenize(str) {
+  return str.toLowerCase().replace(/[^a-z0-9\s]/g, ' ').split(/\s+/).filter(function(t) {
+    return t.length > 0 && !STOP_WORDS.has(t);
+  });
+}
+
+// ── STEM: return first 5 chars if token is 5+ chars long ──
+function getStem(token) {
+  if (token.length >= 5) {
+    return token.slice(0, 5);
+  }
+  return null;
+}
+
+// ── TOKEN MATCHES a corpus word (exact or stem prefix) ──
+function tokenMatchesCorpus(token, corpusWords) {
+  var stem = getStem(token);
+  for (var k = 0; k < corpusWords.length; k++) {
+    var word = corpusWords[k];
+    if (word === token) return true;
+    if (stem && word.indexOf(stem) === 0) return true;
+  }
+  return false;
+}
+
+// ── BEST ANSWER MATCHER ──
+function findBestAnswer(query) {
+  var tokens = tokenize(query);
+  if (tokens.length === 0) return null;
+
+  var bestScore = 0;
+  var bestEntry = null;
+
+  for (var i = 0; i < qaData.length; i++) {
+    var entry = qaData[i];
+    var questionWords = tokenize(entry.question);
+    var answerWords = tokenize(entry.answer);
+
+    var score = 0;
+    for (var j = 0; j < tokens.length; j++) {
+      var token = tokens[j];
+      if (tokenMatchesCorpus(token, questionWords)) {
+        score += 3;
+      } else if (tokenMatchesCorpus(token, answerWords)) {
+        score += 1;
+      }
+    }
+
+    if (score > bestScore) {
+      bestScore = score;
+      bestEntry = entry;
+    }
+  }
+
+  return { entry: bestEntry, score: bestScore };
+}
+
+// ── FALLBACK SUGGESTION CHIPS ──
+var fallbackSuggestions = [
+  { label: 'Is recreational marijuana legal?', query: 'Is recreational marijuana now legal under federal law?' },
+  { label: 'What about state dispensaries?', query: 'I own a state-licensed dispensary — what changes?' },
+  { label: 'Hemp and CBD status', query: 'What about hemp and CBD?' },
+  { label: 'Banking impact', query: 'Will banks now serve state-licensed cannabis businesses?' }
+];
+
+function buildFallbackSuggestions() {
+  var html = '<div class="best-answer-fallback-chips">';
+  for (var i = 0; i < fallbackSuggestions.length; i++) {
+    var s = fallbackSuggestions[i];
+    html += '<button class="chip chip--fallback" data-query="' + escapeHTML(s.query) + '">' + escapeHTML(s.label) + '</button>';
+  }
+  html += '</div>';
+  return html;
+}
+
+function bindFallbackChips() {
+  var chips = bestAnswerCard.querySelectorAll('.chip--fallback');
+  chips.forEach(function(chip) {
+    chip.addEventListener('click', function() {
+      var q = chip.getAttribute('data-query');
+      qaSearchEl.value = q;
+      showBestAnswer(q);
+      runAccordionFilter(q);
+    });
+  });
+}
+
+// ── SHOW BEST ANSWER CARD ──
+var bestAnswerCard = document.getElementById('bestAnswerCard');
+
+function showBestAnswer(query) {
+  if (!query || query.trim().length < 3) {
+    bestAnswerCard.classList.remove('is-visible');
+    bestAnswerCard.innerHTML = '';
+    return;
+  }
+
+  var result = findBestAnswer(query.trim());
+
+  bestAnswerCard.classList.add('is-visible');
+
+  if (!result || result.score < 2) {
+    bestAnswerCard.innerHTML =
+      '<div class="best-answer-label">Best Answer</div>' +
+      '<p class="best-answer-no-match">I don&#8217;t have a specific answer to that. Try one of the topics below, or check the Federal Register document linked above.</p>' +
+      buildFallbackSuggestions();
+    bindFallbackChips();
+    return;
+  }
+
+  bestAnswerCard.innerHTML =
+    '<div class="best-answer-label">Best Answer</div>' +
+    '<div class="best-answer-question">' + escapeHTML(result.entry.question) + '</div>' +
+    '<div class="best-answer-body">' + escapeHTML(result.entry.answer) + '</div>';
+}
+
+function escapeHTML(str) {
+  return str
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+}
+
+// ── ASK BUTTON & ENTER KEY ──
+var qaSearchEl = document.getElementById('qaSearch');
+var qaAskBtn = document.getElementById('qaAskBtn');
+
+qaAskBtn.addEventListener('click', function() {
+  showBestAnswer(qaSearchEl.value);
+});
+
+qaSearchEl.addEventListener('keydown', function(e) {
+  if (e.key === 'Enter') {
+    showBestAnswer(qaSearchEl.value);
+  }
+});
+
+// Also trigger automatically when 3+ chars typed (live)
+qaSearchEl.addEventListener('input', function() {
+  var val = this.value;
+  if (val.trim().length >= 3) {
+    showBestAnswer(val);
+  } else if (val.trim().length === 0) {
+    bestAnswerCard.classList.remove('is-visible');
+    bestAnswerCard.innerHTML = '';
+  }
+  // also run existing accordion filter below
+  runAccordionFilter(val);
+});
+
+// ── ACCORDION TOGGLE ──
+function openItem(item) {
+  var trigger = item.querySelector('.accordion-trigger');
+  var body = item.querySelector('.accordion-body');
+  trigger.setAttribute('aria-expanded', 'true');
+  body.classList.add('is-open');
+}
+
+function closeItem(item) {
+  var trigger = item.querySelector('.accordion-trigger');
+  var body = item.querySelector('.accordion-body');
+  trigger.setAttribute('aria-expanded', 'false');
+  body.classList.remove('is-open');
+}
+
+document.querySelectorAll('.accordion-trigger').forEach(function(trigger) {
+  trigger.addEventListener('click', function() {
+    var item = trigger.closest('.accordion-item');
+    var isOpen = trigger.getAttribute('aria-expanded') === 'true';
+    if (isOpen) {
+      closeItem(item);
+    } else {
+      openItem(item);
+    }
+  });
+});
+
+// ── CHIP CLICK: populate search AND show best answer ──
+document.querySelectorAll('.chip').forEach(function(chip) {
+  chip.addEventListener('click', function() {
+    var targetId = chip.getAttribute('data-target');
+    var targetItem = document.getElementById(targetId);
+
+    // Find matching qaData entry and populate search with the question text
+    var matchingEntry = null;
+    for (var i = 0; i < qaData.length; i++) {
+      if (qaData[i].id === targetId) {
+        matchingEntry = qaData[i];
+        break;
+      }
+    }
+
+    if (matchingEntry) {
+      qaSearchEl.value = matchingEntry.question;
+      showBestAnswer(matchingEntry.question);
+    }
+
+    if (!targetItem) return;
+    openItem(targetItem);
+    setTimeout(function() {
+      targetItem.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }, 30);
+  });
+});
+
+// ── STORE ORIGINAL BODY HTML ──
+var originalBodyHTML = new Map();
+document.querySelectorAll('.accordion-item').forEach(function(item) {
+  var body = item.querySelector('.accordion-body');
+  if (body) {
+    originalBodyHTML.set(item.id, body.innerHTML);
+  }
+});
+
+function escapeRegex(str) {
+  return str.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+}
+
+function highlightText(html, query) {
+  if (!query) return html;
+  var safeQuery = escapeRegex(query);
+  var regex = new RegExp('(' + safeQuery + ')', 'gi');
+  return html.replace(/>([^<]*)</g, function(match, text) {
+    return '>' + text.replace(regex, '<mark class="search-highlight">$1</mark>') + '<';
+  });
+}
+
+// ── ACCORDION FILTER (used by search input) ──
+function runAccordionFilter(rawValue) {
+  var query = rawValue.trim().toLowerCase();
+
+  document.querySelectorAll('.accordion-item').forEach(function(item) {
+    var trigger = item.querySelector('.accordion-trigger');
+    var body = item.querySelector('.accordion-body');
+    var origHTML = originalBodyHTML.get(item.id) || (body ? body.innerHTML : '');
+
+    if (!query) {
+      item.classList.remove('is-dimmed');
+      item.style.display = '';
+      if (body) {
+        body.innerHTML = origHTML;
+      }
+    } else {
+      var questionText = trigger ? trigger.textContent.toLowerCase() : '';
+      var answerText = body ? body.textContent.toLowerCase() : '';
+      var matches = questionText.includes(query) || answerText.includes(query);
+
+      if (matches) {
+        item.classList.remove('is-dimmed');
+        item.style.display = '';
+        if (body) {
+          body.innerHTML = highlightText(origHTML, rawValue.trim());
+        }
+        openItem(item);
+      } else {
+        item.classList.add('is-dimmed');
+        if (body) {
+          body.innerHTML = origHTML;
+        }
+      }
+    }
+  });
+}
+
+</script>
+</body>
+</html>
